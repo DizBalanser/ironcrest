@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>IronCrest — Quest Registration</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="css/mockups.css" /></head>
+<body>
+  <div class="topbar"><span><strong>IronCrest</strong> · React SPA mockup</span><span>Route: <code>/register-quest/42</code> · Multi-step → <code>POST /api/quest-entries</code></span></div>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark"></span> IronCrest</a><nav class="nav-links"><a href="index.html">Hub</a><a href="02-quests.html">← Quest Board</a><a href="06-dashboard.html">Dashboard</a></nav></div></header>
+  <main class="wrap">
+    <div class="grid-2">
+      <div>
+        <img class="card-img" style="height:220px;border-radius:var(--radius)" src="https://picsum.photos/seed/questdetail/600/320" alt="" />
+        <h1 class="page-title" style="margin-top:1rem">Dragon's Lair Siege</h1>
+        <p class="page-sub mb-0"><span class="chip chip-hard">Hard</span> <span class="chip chip-party">Party (4)</span> · Min rank: Knight</p>
+        <p class="text-muted mt-1">Reward: 500 gold · 200 XP · Posted by: Commander Roland</p>
+        <div class="card mt-2"><div class="card-body"><strong>Party slots</strong><div style="height:10px;background:var(--surface-light);border-radius:5px;margin:0.5rem 0"><div style="width:50%;height:100%;background:var(--gold);border-radius:5px"></div></div><span class="text-muted">2 / 4 registered</span></div></div>
+      </div>
+      <div class="card"><div class="card-body">
+        <h2 class="card-title">Register for Quest</h2>
+        <p class="card-meta">Dynamic fields change by quest type, rank, and order</p>
+        <div class="stepper" role="tablist">
+          <button type="button" class="step active" data-step="0"><span class="step-num">Step 1</span>Quest</button>
+          <button type="button" class="step" data-step="1"><span class="step-num">Step 2</span>Party</button>
+          <button type="button" class="step" data-step="2"><span class="step-num">Step 3</span>Rank</button>
+          <button type="button" class="step" data-step="3"><span class="step-num">Step 4</span>Confirm</button>
+        </div>
+        <div class="step-panels">
+          <div class="panel active" data-panel="0">
+            <p><strong>Dragon's Lair Siege</strong> — Hard · Party quest</p>
+            <p class="text-muted">This is a party quest. Next step: select your role.</p>
+          </div>
+          <div class="panel" data-panel="1">
+            <p class="text-muted">Shown only for party quests. Select your combat role.</p>
+            <div class="filter-group"><label>Party role</label><select><option>Tank (frontline)</option><option>DPS (damage)</option><option>Support (healer)</option></select></div>
+            <div class="filter-group"><label>Preferred position</label><select><option>1st slot</option><option>2nd slot</option><option>Any available</option></select></div>
+          </div>
+          <div class="panel" data-panel="2">
+            <p class="text-muted">Shown when quest min_rank > your rank. Your rank: <strong>Knight</strong> ✓</p>
+            <label><input type="checkbox" /> I confirm I meet the rank requirement</label>
+            <label class="mt-1" style="display:block"><input type="checkbox" /> I accept responsibility for quest failure penalties</label>
+          </div>
+          <div class="panel" data-panel="3">
+            <p><strong>Dragon's Lair Siege</strong> · Party · Role: Tank</p>
+            <p class="text-muted">POST /api/quest-entries with quest_id + party_role</p>
+            <button class="btn btn-primary mt-2">⚔️ Confirm registration</button>
+          </div>
+        </div>
+      </div></div>
+    </div>
+  </main>
+  <footer class="site-footer">IronCrest · Mockup only</footer>
+  <script>
+    (function(){var s=document.querySelectorAll(".step"),p=document.querySelectorAll(".panel");s.forEach(function(b){b.addEventListener("click",function(){var i=b.getAttribute("data-step");s.forEach(function(x){x.classList.toggle("active",x===b)});p.forEach(function(x){x.classList.toggle("active",x.getAttribute("data-panel")===i)})})})})();
+  </script>
+</body>
+</html>

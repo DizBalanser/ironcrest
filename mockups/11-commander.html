@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>IronCrest — Commander</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="css/mockups.css" /></head>
+<body>
+  <div class="topbar"><span><strong>IronCrest</strong> · React SPA mockup</span><span>Route: <code>/commander/order</code></span></div>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark"></span> IronCrest</a><nav class="nav-links"><a href="index.html">Hub</a><a href="06-dashboard.html">Dashboard</a><a href="11-commander.html" class="active">Commander</a></nav></div></header>
+  <main class="wrap">
+    <h1 class="page-title">Order: Iron Wolves ⚔️</h1><p class="page-sub">Commander panel — roster, quests, approvals</p>
+    <div class="stats">
+      <div class="stat-card"><div class="val">24</div><div class="lbl">Knights</div></div>
+      <div class="stat-card"><div class="val">156</div><div class="lbl">Quests completed</div></div>
+      <div class="stat-card"><div class="val">3</div><div class="lbl">Active quests</div></div>
+      <div class="stat-card"><div class="val">★ 4.8</div><div class="lbl">Order rating</div></div>
+    </div>
+    <div class="grid-2">
+      <div>
+        <div class="section"><div class="section-head"><h2>Roster</h2></div>
+          <div class="table-wrap"><table class="data"><thead><tr><th>Knight</th><th>Rank</th><th>Quests</th><th>Joined</th></tr></thead><tbody>
+            <tr><td>Sir Sanatbek</td><td><span class="chip chip-rare">Knight</span></td><td>14</td><td>Apr 2026</td></tr>
+            <tr><td>Sir Aldric</td><td><span class="chip chip-elite">Elite</span></td><td>45</td><td>Jan 2026</td></tr>
+            <tr><td>Lady Freya</td><td><span class="chip chip-rare">Knight</span></td><td>22</td><td>Feb 2026</td></tr>
+            <tr><td>Sir Borin</td><td><span class="chip chip-common">Squire</span></td><td>3</td><td>May 2026</td></tr>
+          </tbody></table></div>
+        </div>
+      </div>
+      <div>
+        <div class="section"><div class="section-head"><h2>Post New Quest</h2></div>
+          <div class="card"><div class="card-body">
+            <div class="filter-group"><label>Quest title</label><input type="text" placeholder="Quest name" /></div>
+            <div class="filter-group"><label>Type</label><select><option>Solo</option><option>Party</option></select></div>
+            <div class="filter-group"><label>Difficulty</label><select><option>Easy</option><option>Medium</option><option>Hard</option><option>Elite</option></select></div>
+            <div class="filter-group"><label>Reward (gold)</label><input type="number" placeholder="100" /></div>
+            <div class="filter-group"><label>Description</label><textarea placeholder="Describe the quest…"></textarea></div>
+            <button class="btn btn-primary">Post quest</button>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">IronCrest · Mockup only</footer>
+</body>
+</html>

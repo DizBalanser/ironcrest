@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>IronCrest — Loadout Builder</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="css/mockups.css" /></head>
+<body>
+  <div class="topbar"><span><strong>IronCrest</strong> · React SPA mockup</span><span>Route: <code>/loadouts/3</code> · <code>PUT /api/loadouts/3/items</code></span></div>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark"></span> IronCrest</a><nav class="nav-links"><a href="index.html">Hub</a><a href="06-dashboard.html">Dashboard</a><a href="08-loadout-builder.html" class="active">Loadout builder</a></nav></div></header>
+  <main class="wrap">
+    <div class="flex-between">
+      <div><h1 class="page-title">PvP Tank Build</h1><p class="page-sub mb-0">Drag equipment from armory into slots · dnd-kit + live stats</p></div>
+      <div class="flex gap"><button class="btn btn-ghost">Discard</button><button class="btn btn-primary">Save loadout</button></div>
+    </div>
+    <div class="builder mt-2">
+      <div>
+        <div class="builder-main">
+          <div class="armory">
+            <h3>Armory</h3>
+            <input type="text" placeholder="Search equipment…" style="margin-bottom:0.75rem" />
+            <div class="library-item"><span class="drag-handle">⠿</span> Dragon Slayer Sword <span class="chip chip-legendary" style="margin-left:auto">LEG</span></div>
+            <div class="library-item"><span class="drag-handle">⠿</span> Iron Tower Shield <span class="chip chip-rare" style="margin-left:auto">RARE</span></div>
+            <div class="library-item"><span class="drag-handle">⠿</span> Steel Plate Armor <span class="chip chip-uncommon" style="margin-left:auto">UNC</span></div>
+            <div class="library-item"><span class="drag-handle">⠿</span> Crown of Valor <span class="chip chip-rare" style="margin-left:auto">RARE</span></div>
+            <div class="library-item"><span class="drag-handle">⠿</span> Leather Greaves <span class="chip chip-common" style="margin-left:auto">COM</span></div>
+            <div class="library-item"><span class="drag-handle">⠿</span> Amulet of Fortune <span class="chip chip-legendary" style="margin-left:auto">LEG</span></div>
+            <div class="library-item"><span class="drag-handle">⠿</span> Silver Longsword <span class="chip chip-uncommon" style="margin-left:auto">UNC</span></div>
+            <p class="text-muted mt-1">Drop onto a slot →</p>
+          </div>
+          <div class="slot-grid">
+            <div class="drop-zone filled">
+              <h4>🪖 Helmet</h4>
+              <div class="canvas-chip"><span class="drag-handle">⠿</span> Crown of Valor <span class="chip chip-rare">R</span></div>
+              <p class="text-muted" style="font-size:0.72rem">DEF+15 AGI+5</p>
+            </div>
+            <div class="drop-zone filled">
+              <h4>🛡️ Chest</h4>
+              <div class="canvas-chip"><span class="drag-handle">⠿</span> Steel Plate Armor <span class="chip chip-uncommon">U</span></div>
+              <p class="text-muted" style="font-size:0.72rem">DEF+22 HP+15</p>
+            </div>
+            <div class="drop-zone filled">
+              <h4>🦿 Legs</h4>
+              <div class="canvas-chip"><span class="drag-handle">⠿</span> Leather Greaves <span class="chip chip-common">C</span></div>
+              <p class="text-muted" style="font-size:0.72rem">DEF+8 AGI+12</p>
+            </div>
+            <div class="drop-zone filled">
+              <h4>⚔️ Weapon</h4>
+              <div class="canvas-chip"><span class="drag-handle">⠿</span> Dragon Slayer <span class="chip chip-legendary">L</span></div>
+              <p class="text-muted" style="font-size:0.72rem">ATK+45 AGI+10</p>
+            </div>
+            <div class="drop-zone filled">
+              <h4>🛡️ Shield</h4>
+              <div class="canvas-chip"><span class="drag-handle">⠿</span> Iron Tower <span class="chip chip-rare">R</span></div>
+              <p class="text-muted" style="font-size:0.72rem">DEF+30 HP+20</p>
+            </div>
+            <div class="drop-zone filled">
+              <h4>💎 Accessory</h4>
+              <div class="canvas-chip"><span class="drag-handle">⠿</span> Amulet of Fortune <span class="chip chip-legendary">L</span></div>
+              <p class="text-muted" style="font-size:0.72rem">ATK+10 DEF+10 HP+30</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <aside class="metrics">
+        <h3>Live Stats</h3>
+        <div class="metric-row"><span>Total ATK</span><strong>65</strong></div>
+        <div class="metric-row"><span>Total DEF</span><strong>85</strong></div>
+        <div class="metric-row"><span>Total AGI</span><strong>27</strong></div>
+        <div class="metric-row"><span>Total HP bonus</span><strong>+65</strong></div>
+        <div class="metric-row"><span>Weight</span><strong>37 / 50</strong></div>
+        <div class="metric-row"><span>Combat readiness</span><strong>87%</strong></div>
+        <div class="bar-chart">
+          <div class="text-muted" style="font-size:0.75rem;margin-bottom:0.35rem">Stat distribution</div>
+          <div class="bar-row"><span>ATK</span><div class="bar-track"><div class="bar-fill" style="width:65%"></div></div></div>
+          <div class="bar-row"><span>DEF</span><div class="bar-track"><div class="bar-fill" style="width:85%"></div></div></div>
+          <div class="bar-row"><span>AGI</span><div class="bar-track"><div class="bar-fill" style="width:27%"></div></div></div>
+          <div class="bar-row"><span>HP</span><div class="bar-track"><div class="bar-fill" style="width:55%"></div></div></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">IronCrest · Mockup only</footer>
+</body>
+</html>

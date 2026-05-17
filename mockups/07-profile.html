@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>IronCrest — Profile</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="css/mockups.css" /></head>
+<body>
+  <div class="topbar"><span><strong>IronCrest</strong> · React SPA mockup</span><span>Route: <code>/profile</code></span></div>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark"></span> IronCrest</a><nav class="nav-links"><a href="index.html">Hub</a><a href="06-dashboard.html">Dashboard</a><a href="07-profile.html" class="active">Profile</a></nav></div></header>
+  <main class="wrap">
+    <h1 class="page-title">Knight Profile</h1><p class="page-sub">Your character sheet — stats, rank, and bio</p>
+    <div class="grid-2">
+      <div class="card"><div class="card-body">
+        <div style="width:80px;height:80px;border-radius:50%;background:var(--gold-light);border:3px solid var(--gold);margin-bottom:1rem;display:flex;align-items:center;justify-content:center;font-size:2rem">⚔️</div>
+        <h2 class="card-title">Sir Sanatbek</h2>
+        <p class="card-meta">Rank: <span class="chip chip-rare">Knight</span> · Order: Iron Wolves</p>
+        <div class="stats" style="grid-template-columns:repeat(2,1fr);margin-bottom:1rem">
+          <div class="stat-card"><div class="val">25</div><div class="lbl">Base ATK</div></div>
+          <div class="stat-card"><div class="val">22</div><div class="lbl">Base DEF</div></div>
+          <div class="stat-card"><div class="val">18</div><div class="lbl">Base AGI</div></div>
+          <div class="stat-card"><div class="val">150</div><div class="lbl">Base HP</div></div>
+        </div>
+        <p class="text-muted">XP: 1,240 / 2,000 to Elite</p>
+        <div style="height:10px;background:var(--surface-light);border-radius:5px;margin:0.5rem 0"><div style="width:62%;height:100%;background:var(--gold);border-radius:5px"></div></div>
+        <p class="text-muted">Gold: 2,450</p>
+      </div></div>
+      <div class="card"><div class="card-body">
+        <h3 class="card-title">Edit Profile</h3>
+        <div class="filter-group"><label>Display name</label><input type="text" value="Sir Sanatbek" /></div>
+        <div class="filter-group"><label>Email</label><input type="email" value="sanatbek@example.com" /></div>
+        <div class="filter-group"><label>Bio</label><textarea>Fearless knight of the Iron Wolves. Specializes in tank builds and frontline combat. Veteran of 14 quests.</textarea></div>
+        <div class="filter-group"><label>Avatar</label><input type="text" placeholder="Upload or paste URL" /></div>
+        <button class="btn btn-primary">Save profile</button>
+        <hr style="border-color:var(--border);margin:1.25rem 0" />
+        <h3 class="card-title">Change Password</h3>
+        <div class="filter-group"><label>Current password</label><input type="password" /></div>
+        <div class="filter-group"><label>New password</label><input type="password" /></div>
+        <div class="filter-group"><label>Confirm</label><input type="password" /></div>
+        <button class="btn btn-secondary">Update password</button>
+      </div></div>
+    </div>
+  </main>
+  <footer class="site-footer">IronCrest · Mockup only</footer>
+</body>
+</html>

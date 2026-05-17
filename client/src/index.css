@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+@plugin "daisyui" {
+  themes: dark --default
+}
+
+@theme {
+  --color-gold: #C9A84C;
+  --color-gold-dark: #8B6914;
+  --color-gold-light: #E8D48B;
+  --color-crimson: #8B2D3A;
+  --color-crimson-light: #B84455;
+  --color-steel: #1E2028;
+  --color-stone: #2C3038;
+  --color-night: #14161A;
+  --color-parchment: #E8E6E1;
+  --color-grey: #6B7280;
+  --font-heading: 'Cinzel', serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+/* ── Base ── */
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: linear-gradient(145deg, var(--color-night) 0%, #1a1c22 50%, var(--color-steel) 100%);
+  color: var(--color-parchment);
+  min-height: 100vh;
+}
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); color: var(--color-gold); }
+
+/* ── Card glow ── */
+.card-dark {
+  background: linear-gradient(135deg, var(--color-stone) 0%, var(--color-steel) 100%);
+  border: 1px solid rgba(201, 168, 76, 0.15);
+  border-radius: 12px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+.card-dark:hover {
+  border-color: rgba(201, 168, 76, 0.4);
+  box-shadow: 0 0 20px rgba(201, 168, 76, 0.1);
+  transform: translateY(-2px);
+}
+
+/* ── Gold button ── */
+.btn-gold {
+  background: linear-gradient(135deg, var(--color-gold) 0%, var(--color-gold-dark) 100%);
+  color: var(--color-night);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 0.85rem;
+}
+.btn-gold:hover { filter: brightness(1.1); transform: translateY(-1px); box-shadow: 0 4px 15px rgba(201, 168, 76, 0.3); }
+
+.btn-crimson {
+  background: linear-gradient(135deg, var(--color-crimson) 0%, #6b1d28 100%);
+  color: var(--color-parchment);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  padding: 0.6rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.85rem;
+}
+.btn-crimson:hover { filter: brightness(1.2); }
+
+/* ── Tier badges ── */
+.tier-common { color: #9CA3AF; border-color: #9CA3AF; }
+.tier-uncommon { color: #34D399; border-color: #34D399; }
+.tier-rare { color: #60A5FA; border-color: #60A5FA; }
+.tier-legendary { color: #F59E0B; border-color: #F59E0B; text-shadow: 0 0 8px rgba(245,158,11,0.4); }
+
+/* ── Difficulty ── */
+.diff-easy { color: #34D399; }
+.diff-medium { color: #FBBF24; }
+.diff-hard { color: #F87171; }
+.diff-elite { color: #A855F7; text-shadow: 0 0 8px rgba(168,85,247,0.4); }
+
+/* ── Stat bar ── */
+.stat-bar { height: 6px; border-radius: 3px; background: rgba(255,255,255,0.1); overflow: hidden; }
+.stat-bar-fill { height: 100%; border-radius: 3px; transition: width 0.5s ease; }
+.stat-atk .stat-bar-fill { background: linear-gradient(90deg, #EF4444, #F87171); }
+.stat-def .stat-bar-fill { background: linear-gradient(90deg, #3B82F6, #60A5FA); }
+.stat-agi .stat-bar-fill { background: linear-gradient(90deg, #10B981, #34D399); }
+.stat-hp .stat-bar-fill { background: linear-gradient(90deg, #F59E0B, #FBBF24); }
+
+/* ── Layout ── */
+.page-container { max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; }
+.grid-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+
+/* ── Loadout slots ── */
+.slot-zone {
+  border: 2px dashed rgba(201, 168, 76, 0.3);
+  border-radius: 10px;
+  padding: 1rem;
+  min-height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  background: rgba(201, 168, 76, 0.03);
+}
+.slot-zone.filled { border-style: solid; border-color: rgba(201, 168, 76, 0.5); background: rgba(201, 168, 76, 0.08); }
+.slot-zone:hover { border-color: var(--color-gold); background: rgba(201, 168, 76, 0.1); }
+
+/* ── Mobile ── */
+@media (max-width: 768px) {
+  .grid-cards { grid-template-columns: 1fr; }
+  .page-container { padding: 1rem; }
+  h1 { font-size: clamp(1.4rem, 4vw, 2rem); }
+  .nav-links { display: none; }
+  .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--color-steel); padding: 1rem; border-bottom: 1px solid rgba(201, 168, 76, 0.2); }
+  .mobile-toggle { display: block !important; }
+}
+@media (min-width: 769px) {
+  .mobile-toggle { display: none !important; }
+}
+
+/* ── Mood emojis ── */
+.mood-victorious { color: #F59E0B; }
+.mood-brave { color: #3B82F6; }
+.mood-weary { color: #9CA3AF; }
+.mood-defeated { color: #EF4444; }
+
+/* ── Stepper ── */
+.stepper-dot {
+  width: 2.5rem; height: 2.5rem; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-heading); font-weight: 700;
+  border: 2px solid var(--color-grey); color: var(--color-grey);
+  transition: all 0.3s ease;
+}
+.stepper-dot.active { border-color: var(--color-gold); color: var(--color-gold); background: rgba(201,168,76,0.15); }
+.stepper-dot.done { border-color: #34D399; color: #34D399; background: rgba(52,211,153,0.15); }
+.stepper-line { flex: 1; height: 2px; background: var(--color-grey); margin: 0 0.5rem; }
+.stepper-line.done { background: #34D399; }
+
+/* ── Rank badge ── */
+.rank-squire { background: #6B7280; color: white; }
+.rank-knight { background: #3B82F6; color: white; }
+.rank-elite { background: #A855F7; color: white; }
+.rank-champion { background: linear-gradient(135deg, #F59E0B, #EF4444); color: white; }

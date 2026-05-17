@@ -1,0 +1,16 @@
+# Server
+server/vendor/
+server/.env
+server/database/database.sqlite
+server/storage/logs/*.log
+
+# Client
+client/node_modules/
+client/dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>IronCrest — Quest Board</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="css/mockups.css" /></head>
+<body>
+  <div class="topbar"><span><strong>IronCrest</strong> · React SPA mockup</span><span>Route: <code>/quests</code> · <code>GET /api/quests</code></span></div>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark"></span> IronCrest</a><nav class="nav-links"><a href="index.html">Hub</a><a href="01-home.html">Home</a><a href="02-quests.html" class="active">Quests</a><a href="04-armory.html">Armory</a><a href="06-dashboard.html">Dashboard</a></nav></div></header>
+  <main class="wrap">
+    <h1 class="page-title">Quest Board</h1><p class="page-sub">Browse available quests — filter by type, difficulty, and reward</p>
+    <div class="layout-split">
+      <aside class="filters"><h3>Filters</h3>
+        <div class="filter-group"><label>Type</label><select><option>All</option><option>Solo</option><option>Party</option></select></div>
+        <div class="filter-group"><label>Difficulty</label><select><option>All</option><option>Easy</option><option>Medium</option><option>Hard</option><option>Elite</option></select></div>
+        <div class="filter-group"><label>Min. reward</label><input type="number" placeholder="Gold…" /></div>
+        <div class="filter-group"><label>Search</label><input type="text" placeholder="Quest name…" /></div>
+        <button class="btn btn-primary" style="width:100%">Apply filters</button>
+      </aside>
+      <div><div class="grid-3">
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/q1/400/160" alt="" /><div class="card-body"><h3 class="card-title">Dragon's Lair Siege</h3><p class="card-meta"><span class="chip chip-hard">Hard</span> <span class="chip chip-party">Party (4)</span></p><p class="text-muted">500g · 200 XP · Min: Knight</p><a class="btn btn-sm btn-primary" href="03-quest-register.html">Register</a></div></article>
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/q2/400/160" alt="" /><div class="card-body"><h3 class="card-title">Escort the Merchant</h3><p class="card-meta"><span class="chip chip-medium">Medium</span> <span class="chip chip-solo">Solo</span></p><p class="text-muted">120g · 80 XP · Min: Squire</p><a class="btn btn-sm btn-primary" href="03-quest-register.html">Register</a></div></article>
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/q3/400/160" alt="" /><div class="card-body"><h3 class="card-title">The Fallen Keep</h3><p class="card-meta"><span class="chip chip-elite">Elite</span> <span class="chip chip-party">Party (6)</span></p><p class="text-muted">800g · 400 XP · Min: Elite</p><a class="btn btn-sm btn-primary" href="03-quest-register.html">Register</a></div></article>
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/q4/400/160" alt="" /><div class="card-body"><h3 class="card-title">Bandit Camp Raid</h3><p class="card-meta"><span class="chip chip-easy">Easy</span> <span class="chip chip-solo">Solo</span></p><p class="text-muted">50g · 30 XP · Min: Squire</p><a class="btn btn-sm btn-primary" href="03-quest-register.html">Register</a></div></article>
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/q5/400/160" alt="" /><div class="card-body"><h3 class="card-title">Forest Patrol</h3><p class="card-meta"><span class="chip chip-easy">Easy</span> <span class="chip chip-party">Party (2)</span></p><p class="text-muted">80g · 50 XP · Min: Squire</p><a class="btn btn-sm btn-primary" href="03-quest-register.html">Register</a></div></article>
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/q6/400/160" alt="" /><div class="card-body"><h3 class="card-title">Arena Championship</h3><p class="card-meta"><span class="chip chip-hard">Hard</span> <span class="chip chip-solo">Solo</span></p><p class="text-muted">300g · 150 XP · Min: Knight</p><a class="btn btn-sm btn-primary" href="03-quest-register.html">Register</a></div></article>
+      </div></div>
+    </div>
+  </main>
+  <footer class="site-footer">IronCrest · Mockup only</footer>
+</body>
+</html>

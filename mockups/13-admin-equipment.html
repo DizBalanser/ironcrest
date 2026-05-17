@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>IronCrest — Admin Equipment</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="css/mockups.css" /></head>
+<body>
+  <div class="topbar"><span><strong>IronCrest</strong> · React SPA mockup</span><span>Route: <code>/admin/equipment</code> · <code>GET /api/admin/equipment</code></span></div>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark"></span> IronCrest</a><nav class="nav-links"><a href="index.html">Hub</a><a href="12-admin-users.html">Admin Users</a><a href="13-admin-equipment.html" class="active">Admin Equipment</a></nav></div></header>
+  <main class="wrap">
+    <div class="flex-between"><div><h1 class="page-title">Equipment Management</h1><p class="page-sub mb-0">Admin panel — CRUD armory items</p></div><button class="btn btn-primary">+ New Equipment</button></div>
+    <div class="grid-2 mt-2">
+      <div class="table-wrap"><table class="data"><thead><tr><th>Name</th><th>Slot</th><th>Tier</th><th>ATK</th><th>DEF</th><th>Actions</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Dragon Slayer</strong></td><td>Weapon</td><td><span class="chip chip-legendary">LEG</span></td><td>+45</td><td>0</td><td><button class="btn btn-sm btn-primary">Edit</button> <button class="btn btn-sm btn-ghost">Del</button></td></tr>
+          <tr><td><strong>Iron Tower Shield</strong></td><td>Shield</td><td><span class="chip chip-rare">RARE</span></td><td>0</td><td>+30</td><td><button class="btn btn-sm btn-primary">Edit</button> <button class="btn btn-sm btn-ghost">Del</button></td></tr>
+          <tr><td><strong>Steel Plate Armor</strong></td><td>Chest</td><td><span class="chip chip-uncommon">UNC</span></td><td>0</td><td>+22</td><td><button class="btn btn-sm btn-primary">Edit</button> <button class="btn btn-sm btn-ghost">Del</button></td></tr>
+          <tr><td><strong>Crown of Valor</strong></td><td>Helmet</td><td><span class="chip chip-rare">RARE</span></td><td>0</td><td>+15</td><td><button class="btn btn-sm btn-primary">Edit</button> <button class="btn btn-sm btn-ghost">Del</button></td></tr>
+          <tr><td><strong>Leather Greaves</strong></td><td>Legs</td><td><span class="chip chip-common">COM</span></td><td>0</td><td>+8</td><td><button class="btn btn-sm btn-primary">Edit</button> <button class="btn btn-sm btn-ghost">Del</button></td></tr>
+        </tbody>
+      </table></div>
+      <div class="card"><div class="card-body">
+        <h3 class="card-title">Edit — Dragon Slayer Sword</h3>
+        <div class="filter-group"><label>Name</label><input type="text" value="Dragon Slayer Sword" /></div>
+        <div class="filter-group"><label>Slot</label><select><option>Helmet</option><option>Chest</option><option>Legs</option><option selected>Weapon</option><option>Shield</option><option>Accessory</option></select></div>
+        <div class="filter-group"><label>Tier</label><select><option>Common</option><option>Uncommon</option><option>Rare</option><option selected>Legendary</option></select></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.75rem">
+          <div class="filter-group"><label>ATK bonus</label><input type="number" value="45" /></div>
+          <div class="filter-group"><label>DEF bonus</label><input type="number" value="0" /></div>
+          <div class="filter-group"><label>AGI bonus</label><input type="number" value="10" /></div>
+          <div class="filter-group"><label>HP bonus</label><input type="number" value="0" /></div>
+        </div>
+        <div class="filter-group"><label>Weight</label><input type="number" value="8" /></div>
+        <div class="filter-group"><label>Description</label><textarea>A legendary sword forged in dragon fire. Deals devastating damage to all foes.</textarea></div>
+        <div class="flex gap"><button class="btn btn-primary">Save</button><button class="btn btn-ghost">Cancel</button></div>
+      </div></div>
+    </div>
+  </main>
+  <footer class="site-footer">IronCrest · Mockup only</footer>
+</body>
+</html>

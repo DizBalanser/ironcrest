@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>IronCrest — Admin Users</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="css/mockups.css" /></head>
+<body>
+  <div class="topbar"><span><strong>IronCrest</strong> · React SPA mockup</span><span>Route: <code>/admin/users</code> · <code>GET /api/admin/users</code></span></div>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark"></span> IronCrest</a><nav class="nav-links"><a href="index.html">Hub</a><a href="12-admin-users.html" class="active">Admin Users</a><a href="13-admin-equipment.html">Admin Equipment</a></nav></div></header>
+  <main class="wrap">
+    <h1 class="page-title">User Management</h1><p class="page-sub">Admin panel — manage all knights, commanders, and accounts</p>
+    <input type="text" placeholder="Search by name or email…" style="max-width:300px" />
+    <div class="table-wrap mt-2"><table class="data"><thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Rank</th><th>Active</th><th>Actions</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Sir Sanatbek</strong></td><td>sanat@example.com</td><td><select><option selected>Knight</option><option>Commander</option><option>Admin</option></select></td><td><span class="chip chip-rare">Knight</span></td><td><input type="checkbox" checked /></td><td><button class="btn btn-sm btn-ghost">Edit</button> <button class="btn btn-sm btn-ghost">Delete</button></td></tr>
+        <tr><td><strong>Sir Roland</strong></td><td>roland@example.com</td><td><select><option>Knight</option><option selected>Commander</option><option>Admin</option></select></td><td><span class="chip chip-legendary">Champion</span></td><td><input type="checkbox" checked /></td><td><button class="btn btn-sm btn-ghost">Edit</button> <button class="btn btn-sm btn-ghost">Delete</button></td></tr>
+        <tr><td><strong>Lady Elena</strong></td><td>elena@example.com</td><td><select><option>Knight</option><option selected>Commander</option><option>Admin</option></select></td><td><span class="chip chip-elite">Elite</span></td><td><input type="checkbox" checked /></td><td><button class="btn btn-sm btn-ghost">Edit</button> <button class="btn btn-sm btn-ghost">Delete</button></td></tr>
+        <tr><td><strong>Sir Borin</strong></td><td>borin@example.com</td><td><select><option selected>Knight</option><option>Commander</option><option>Admin</option></select></td><td><span class="chip chip-common">Squire</span></td><td><input type="checkbox" /></td><td><button class="btn btn-sm btn-ghost">Edit</button> <button class="btn btn-sm btn-ghost">Delete</button></td></tr>
+        <tr><td><strong>Admin</strong></td><td>admin@ironcrest.com</td><td><select><option>Knight</option><option>Commander</option><option selected>Admin</option></select></td><td>—</td><td><input type="checkbox" checked /></td><td><button class="btn btn-sm btn-ghost">Edit</button></td></tr>
+      </tbody>
+    </table></div>
+  </main>
+  <footer class="site-footer">IronCrest · Mockup only</footer>
+</body>
+</html>

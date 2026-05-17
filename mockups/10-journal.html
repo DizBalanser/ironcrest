@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>IronCrest — Battle Journal</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="css/mockups.css" /></head>
+<body>
+  <div class="topbar"><span><strong>IronCrest</strong> · React SPA mockup</span><span>Route: <code>/journal</code> · <code>GET /api/journal</code></span></div>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark"></span> IronCrest</a><nav class="nav-links"><a href="index.html">Hub</a><a href="06-dashboard.html">Dashboard</a><a href="10-journal.html" class="active">Journal</a></nav></div></header>
+  <main class="wrap">
+    <div class="flex-between"><div><h1 class="page-title">Battle Journal</h1><p class="page-sub mb-0">Your chronicles of glory and defeat</p></div><button class="btn btn-primary" onclick="document.getElementById('modal').style.display='flex'">+ New entry</button></div>
+    <div class="grid-2 mt-2">
+      <div class="card"><div class="card-body"><div class="flex-between"><h3 class="card-title">Arena Championship Win 🏆</h3><span class="chip chip-legendary">Victorious</span></div><p class="card-meta">2 May 2026 · Quest: Arena Championship</p><p>Defeated Sir Gideon in the finals with a perfectly timed shield bash. The crowd went wild. Earned 300 gold and the arena title.</p><div class="flex gap mt-1"><button class="btn btn-sm btn-ghost">Edit</button><button class="btn btn-sm btn-ghost">Delete</button></div></div></div>
+      <div class="card"><div class="card-body"><div class="flex-between"><h3 class="card-title">Bandit Camp Cleared ⚔️</h3><span class="chip chip-active">Brave</span></div><p class="card-meta">28 Apr 2026 · Quest: Bandit Camp Raid</p><p>Took out the camp single-handedly. The Dragon Slayer Sword made quick work of the bandits. Easy 50 gold.</p><div class="flex gap mt-1"><button class="btn btn-sm btn-ghost">Edit</button><button class="btn btn-sm btn-ghost">Delete</button></div></div></div>
+      <div class="card"><div class="card-body"><div class="flex-between"><h3 class="card-title">Stonewall Disaster 💀</h3><span class="chip chip-failed">Defeated</span></div><p class="card-meta">20 Apr 2026 · Quest: Siege of Stonewall</p><p>Our party was overwhelmed. Need better coordination and higher rank loadouts before attempting Elite quests again.</p><div class="flex gap mt-1"><button class="btn btn-sm btn-ghost">Edit</button><button class="btn btn-sm btn-ghost">Delete</button></div></div></div>
+      <div class="card"><div class="card-body"><div class="flex-between"><h3 class="card-title">First Day as Knight 🛡️</h3><span class="chip chip-medium">Weary</span></div><p class="card-meta">15 Apr 2026</p><p>Promoted from Squire to Knight today! Joined the Iron Wolves order. Commander Roland welcomed me personally.</p><div class="flex gap mt-1"><button class="btn btn-sm btn-ghost">Edit</button><button class="btn btn-sm btn-ghost">Delete</button></div></div></div>
+    </div>
+  </main>
+  <div class="modal-backdrop" id="modal" style="display:none" onclick="if(event.target===this)this.style.display='none'"><div class="modal"><h3>New Journal Entry</h3>
+    <div class="filter-group"><label>Title</label><input type="text" placeholder="Battle name or memory" /></div>
+    <div class="filter-group"><label>Date</label><input type="date" /></div>
+    <div class="filter-group"><label>Linked quest</label><select><option>— None —</option><option>Dragon's Lair Siege</option><option>Arena Championship</option></select></div>
+    <div class="filter-group"><label>Mood</label><select><option>🏆 Victorious</option><option>⚔️ Brave</option><option>😓 Weary</option><option>💀 Defeated</option></select></div>
+    <div class="filter-group"><label>Notes</label><textarea placeholder="Describe the battle…"></textarea></div>
+    <div class="flex gap"><button class="btn btn-primary">Save</button><button class="btn btn-ghost" onclick="document.getElementById('modal').style.display='none'">Cancel</button></div>
+  </div></div>
+  <footer class="site-footer">IronCrest · Mockup only</footer>
+</body>
+</html>

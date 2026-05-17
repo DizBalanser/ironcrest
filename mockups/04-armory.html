@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>IronCrest — Armory</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="css/mockups.css" /></head>
+<body>
+  <div class="topbar"><span><strong>IronCrest</strong> · React SPA mockup</span><span>Route: <code>/armory</code> · <code>GET /api/equipment</code></span></div>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark"></span> IronCrest</a><nav class="nav-links"><a href="index.html">Hub</a><a href="01-home.html">Home</a><a href="02-quests.html">Quests</a><a href="04-armory.html" class="active">Armory</a><a href="08-loadout-builder.html">Loadouts</a></nav></div></header>
+  <main class="wrap">
+    <h1 class="page-title">Armory</h1><p class="page-sub">Browse equipment — filter by slot, tier, and category</p>
+    <div class="layout-split">
+      <aside class="filters"><h3>Filters</h3>
+        <div class="filter-group"><label>Slot</label><select><option>All</option><option>Helmet</option><option>Chest</option><option>Legs</option><option>Weapon</option><option>Shield</option><option>Accessory</option></select></div>
+        <div class="filter-group"><label>Tier</label><select><option>All</option><option>Common</option><option>Uncommon</option><option>Rare</option><option>Legendary</option></select></div>
+        <div class="filter-group"><label>Search</label><input type="text" placeholder="Equipment name…" /></div>
+        <button class="btn btn-primary" style="width:100%">Apply</button>
+      </aside>
+      <div><div class="grid-3">
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/eq1/400/140" alt="" /><div class="card-body"><h3 class="card-title">Dragon Slayer Sword</h3><p class="card-meta">Weapon · <span class="chip chip-legendary">Legendary</span></p><p class="text-muted">ATK +45 · AGI +10 · Weight 8</p></div></article>
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/eq2/400/140" alt="" /><div class="card-body"><h3 class="card-title">Iron Tower Shield</h3><p class="card-meta">Shield · <span class="chip chip-rare">Rare</span></p><p class="text-muted">DEF +30 · HP +20 · Weight 12</p></div></article>
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/eq3/400/140" alt="" /><div class="card-body"><h3 class="card-title">Steel Plate Armor</h3><p class="card-meta">Chest · <span class="chip chip-uncommon">Uncommon</span></p><p class="text-muted">DEF +22 · HP +15 · Weight 10</p></div></article>
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/eq4/400/140" alt="" /><div class="card-body"><h3 class="card-title">Crown of Valor</h3><p class="card-meta">Helmet · <span class="chip chip-rare">Rare</span></p><p class="text-muted">DEF +15 · AGI +5 · Weight 3</p></div></article>
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/eq5/400/140" alt="" /><div class="card-body"><h3 class="card-title">Leather Greaves</h3><p class="card-meta">Legs · <span class="chip chip-common">Common</span></p><p class="text-muted">DEF +8 · AGI +12 · Weight 4</p></div></article>
+        <article class="card"><img class="card-img" src="https://picsum.photos/seed/eq6/400/140" alt="" /><div class="card-body"><h3 class="card-title">Amulet of Fortune</h3><p class="card-meta">Accessory · <span class="chip chip-legendary">Legendary</span></p><p class="text-muted">ATK +10 · DEF +10 · HP +30</p></div></article>
+      </div></div>
+    </div>
+  </main>
+  <footer class="site-footer">IronCrest · Mockup only</footer>
+</body>
+</html>

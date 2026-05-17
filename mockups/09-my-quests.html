@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>IronCrest — My Quests</title><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" /><link rel="stylesheet" href="css/mockups.css" /></head>
+<body>
+  <div class="topbar"><span><strong>IronCrest</strong> · React SPA mockup</span><span>Route: <code>/my-quests</code> · <code>GET /api/quest-entries</code></span></div>
+  <header class="nav"><div class="nav-inner"><a class="brand" href="index.html"><span class="brand-mark"></span> IronCrest</a><nav class="nav-links"><a href="index.html">Hub</a><a href="06-dashboard.html">Dashboard</a><a href="09-my-quests.html" class="active">My Quests</a><a href="10-journal.html">Journal</a></nav></div></header>
+  <main class="wrap">
+    <div class="flex-between"><div><h1 class="page-title">My Quests</h1><p class="page-sub mb-0">Active, completed, and failed quest entries</p></div><a class="btn btn-primary" href="02-quests.html">Browse quests</a></div>
+    <div class="table-wrap mt-2"><table class="data"><thead><tr><th>Quest</th><th>Type</th><th>Difficulty</th><th>Role</th><th>Reward</th><th>Status</th><th>Actions</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Dragon's Lair Siege</strong></td><td><span class="chip chip-party">Party</span></td><td><span class="chip chip-hard">Hard</span></td><td>Tank</td><td>500g / 200 XP</td><td><span class="chip chip-active">Active</span></td><td><button class="btn btn-sm btn-ghost">Cancel</button></td></tr>
+        <tr><td><strong>Forest Patrol</strong></td><td><span class="chip chip-party">Party</span></td><td><span class="chip chip-easy">Easy</span></td><td>DPS</td><td>80g / 50 XP</td><td><span class="chip chip-active">Active</span></td><td><button class="btn btn-sm btn-ghost">Cancel</button></td></tr>
+        <tr><td><strong>Arena Championship</strong></td><td><span class="chip chip-solo">Solo</span></td><td><span class="chip chip-hard">Hard</span></td><td>—</td><td>300g / 150 XP</td><td><span class="chip chip-completed">Completed</span></td><td><button class="btn btn-sm btn-primary">Journal</button></td></tr>
+        <tr><td><strong>Bandit Camp Raid</strong></td><td><span class="chip chip-solo">Solo</span></td><td><span class="chip chip-easy">Easy</span></td><td>—</td><td>50g / 30 XP</td><td><span class="chip chip-completed">Completed</span></td><td><button class="btn btn-sm btn-primary">Journal</button></td></tr>
+        <tr><td><strong>Siege of Stonewall</strong></td><td><span class="chip chip-party">Party</span></td><td><span class="chip chip-elite">Elite</span></td><td>Tank</td><td>600g / 350 XP</td><td><span class="chip chip-failed">Failed</span></td><td><span class="text-muted">—</span></td></tr>
+      </tbody>
+    </table></div>
+  </main>
+  <footer class="site-footer">IronCrest · Mockup only</footer>
+</body>
+</html>
