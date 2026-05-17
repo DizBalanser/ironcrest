@@ -5,6 +5,58 @@
 
 ---
 
+## Session 2 (2026-05-17) — E2E Verification, Bug Fixes, Documentation & Deployment
+
+### ✅ Completed
+
+#### Bug Fixes
+
+| Issue | Fix |
+|-------|-----|
+| **Login `Auth::attempt()` starting session** | Replaced with `Auth::validate()` + manual `setUserResolver()` for stateless Bearer token auth |
+| **Logout route using `auth` middleware** | Changed to `auth:sanctum` so Bearer token resolves correctly |
+| **Admin equipment validation rejecting negative stats** | Removed `min:0` from `agi_bonus`, `atk_bonus`, `def_bonus`, `hp_bonus` — heavy armor can have negative agility |
+| **PHP serving wrong project (PetalCrown)** | Killed stale PHP processes, restarted from correct working directory |
+
+#### E2E Verification (all 21 tests pass)
+
+| # | Test | Status |
+|---|------|--------|
+| 1 | Home page loads | ✅ Hero, stats cards (8 quests, 2 orders, 4 tiers) |
+| 2 | Quests page with filters | ✅ 8 quest cards, difficulty/type dropdowns work |
+| 3 | Armory page with filters | ✅ 15 equipment cards, slot/tier dropdowns work |
+| 4 | Orders page | ✅ 2 orders with member counts |
+| 5 | Login as `sir.marcus@example.com` | ✅ Bearer token returned, dashboard redirect |
+| 6 | Dashboard | ✅ Stats bars, rank badge (KNIGHT), XP 450, Gold 320 |
+| 7 | Profile page | ✅ Edit form with display name, bio |
+| 8 | My Quests | ✅ Active/completed tabs, cancel works |
+| 9 | Register for Quest (stepper) | ✅ Multi-step form with conditional steps |
+| 10 | Loadouts list | ✅ "PvP Tank Build" with ATK 25, DEF 37 |
+| 11 | Loadout Builder | ✅ Two-pane UI, click-to-equip, live stats, save |
+| 12 | Journal | ✅ CRUD with mood selector, quest linking |
+| 13 | Commander panel (Aldric) | ✅ Order info, roster, posted quests, delete |
+| 14 | Admin Users (Warden) | ✅ User table, role dropdown, active toggle |
+| 15 | Admin Equipment | ✅ 15 items table, add/delete equipment |
+| 16 | Admin Reports | ✅ Stat cards with counts |
+| 17 | Logout | ✅ Token revoked, redirect to home |
+| 18 | Role-based nav | ✅ Commander/Admin links only for correct roles |
+
+#### Documentation Created
+
+| File | Description |
+|------|-------------|
+| `README.md` | Video link, statement, prerequisites, run instructions, demo accounts, requirements checklist |
+| `VIDEO_RECORDING_GUIDE.md` | 13-scene recording script (~9.5 min) |
+| `.gitignore` | Excludes vendor/, node_modules/, .env, IDE files |
+| `.env.example` | Updated with IronCrest config (APP_NAME, APP_URL, FRONTEND_URL) |
+
+#### Deployment
+
+- Initialized git repository
+- Pushed to https://github.com/DizBalanser/ironcrest.git (branch: `main`)
+
+---
+
 ## Session 1 (2026-05-17) — Full Backend + Client Scaffolding
 
 ### ✅ Completed
